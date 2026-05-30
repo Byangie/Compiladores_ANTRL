@@ -1,0 +1,28 @@
+fondo "lightblue"
+
+titulo color="navy" tamano="36" alineacion="center" "Informe sobre Desarrollo Web"
+
+autor "Angélica Mejía"
+
+h1 color="darkblue" "Introducción"
+
+p alineacion="justify" "El desarrollo web permite crear aplicaciones y documentos accesibles desde un navegador. 
+En este ejemplo, DocScript genera contenido HTML usando una sintaxis más sencilla."
+
+linea
+
+h2 "Tecnologías utilizadas"
+
+tabla
+  fila "Tecnología" "Uso"
+  fila "HTML" "Estructura del documento"
+  fila "CSS" "Estilos visuales"
+  fila "Python" "Lógica del compilador"
+  fila "FastAPI" "Interfaz web"
+fin
+
+imagen src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="Logo HTML5" ancho="180" alineacion="center" borde="3px solid navy" radio="15px"
+
+h2 color="darkgreen" "Conclusión"
+
+p alineacion="justify" "DocScript demuestra cómo un lenguaje propio puede transformarse en HTML mediante un proceso parecido al de un compilador real."

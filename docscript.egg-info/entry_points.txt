@@ -1,0 +1,2 @@
+[console_scripts]
+docscript = docscript.cli:main

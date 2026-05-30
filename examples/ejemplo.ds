@@ -1,0 +1,112 @@
+fondo "lavender"
+
+titulo 
+  color="darkblue"
+  tamano="40"
+  alineacion="center"
+  "Proyecto Final de Compiladores"
+
+autor "Angélica, Josseline, Josue, Katherine, Ariatna, Jonathan"
+
+h1 color="darkred" "¿Qué es un compilador?"
+
+p alineacion="justify" fuente="Arial" "Un compilador es un programa que traduce un lenguaje fuente a otro lenguaje. 
+En este proyecto se desarrolló un DSL llamado DocScript utilizando ANTLR4 y Python para generar documentos HTML automáticamente."
+
+linea
+
+h2 color="darkgreen" "Fases principales de un compilador"
+
+lista
+  item "Análisis léxico"
+  item "Análisis sintáctico"
+  item "Análisis semántico"
+  item "Optimización"
+  item "Generación de código"
+fin
+
+h2 color="purple" "Análisis Léxico"
+
+p alineacion="justify" "Durante esta fase, el Lexer separa el código fuente en tokens. 
+Por ejemplo, palabras como titulo, h1 o imagen son identificadas como tokens del lenguaje."
+
+negrita color="darkblue" "El Lexer convierte texto plano en tokens."
+
+cursiva "ANTLR genera automáticamente el Lexer a partir de la gramática."
+
+subrayado color="darkred" "Los tokens son la base del análisis sintáctico."
+
+linea
+
+h2 color="purple" "Análisis Sintáctico"
+
+p alineacion="justify" "El Parser valida que las instrucciones sigan correctamente la gramática definida en DocScript.g4."
+
+imagen 
+  src="https://es.ryte.com/wiki/img_auth.php/7/7c/AnalizadorSintactico-es-01.png"
+  alt="Árbol sintáctico"
+  ancho="420"
+  alineacion="center"
+  borde="4px solid darkblue"
+  radio="18px"
+
+centrado "Ejemplo de árbol sintáctico generado por ANTLR"
+
+linea
+
+h2 color="purple" "Análisis Semántico"
+
+p alineacion="justify" "El análisis semántico valida reglas lógicas del lenguaje. 
+Por ejemplo, que exista un título principal, que las imágenes tengan src y que las alineaciones sean válidas."
+
+tabla
+  fila "Validación" "Descripción"
+  fila "Título obligatorio" "El documento debe tener titulo"
+  fila "Imagen con src" "Toda imagen necesita una ruta"
+  fila "URL obligatoria" "Todo enlace necesita atributo url"
+  fila "Alineación válida" "Solo left, center, right o justify"
+fin
+
+linea
+
+h2 color="purple" "Generación de Código HTML"
+
+p alineacion="justify" "El patrón Visitor recorre el árbol sintáctico y transforma cada instrucción DocScript en etiquetas HTML equivalentes."
+
+negrita color="green" "DocScript -> HTML"
+
+p alineacion="justify" "Por ejemplo, la instrucción h1 del lenguaje se convierte automáticamente en una etiqueta HTML h1."
+
+imagen 
+  src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg"
+  alt="Logo HTML5"
+  ancho="200"
+  alineacion="center"
+  borde="3px solid orange"
+  radio="20px"
+
+linea
+
+h2 color="purple" "Interfaz Web"
+
+p alineacion="justify" "El proyecto también implementa una interfaz web utilizando FastAPI. 
+Desde el navegador, el usuario puede escribir código DocScript, compilarlo y visualizar el resultado HTML en tiempo real."
+
+imagen
+  src="https://upload.wikimedia.org/wikipedia/commons/1/1a/FastAPI_logo.svg"
+  alt="Logo FastAPI"
+  ancho="260"
+  alineacion="center"
+  borde="3px solid green"
+  radio="15px"
+
+enlace url="https://www.antlr.org/" "Sitio oficial de ANTLR"
+
+enlace url="https://fastapi.tiangolo.com/" "Documentación de FastAPI"
+
+linea
+
+h2 color="darkblue" "Conclusión"
+
+p alineacion="justify" "DocScript demuestra cómo es posible construir un lenguaje específico de dominio utilizando ANTLR, Python y el patrón Visitor. 
+El proyecto implementa las principales fases de un compilador y transforma instrucciones simples en documentos HTML completamente funcionales."

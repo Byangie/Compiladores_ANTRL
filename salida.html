@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>DocScript</title>
+
+    <style>
+
+        body {
+            background-color: lavender;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .documento {
+            background-color: white;
+            max-width: 900px;
+            margin: auto;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            margin-top: 20px;
+        }
+
+        h2 {
+            margin-top: 30px;
+            color: #222;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        ul {
+            line-height: 1.6;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 20px;
+            width: 100%;
+        }
+
+        td {
+            border: 1px solid #444;
+            padding: 8px;
+        }
+
+        img {
+            max-width: 100%;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            color: #0b63ce;
+            font-weight: bold;
+        }
+
+        hr {
+            margin: 30px 0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="documento">
+        
+        <div style="text-align:center; margin-bottom:30px;">
+            <h1 style="color:darkblue; font-size:40px; text-align:center">Proyecto Final de Compiladores</h1>
+        </div>
+        <p style=''><b>Autor:</b> Angélica, Josseline, Josue, Katherine, Ariatna, Jonathan</p>
+<h1 style='color:darkred'>¿Qué es un compilador?</h1>
+<p style='font-family:Arial; text-align:justify'>Un compilador es un programa que traduce un lenguaje fuente a otro lenguaje. <br>En este proyecto se desarrolló un DSL llamado DocScript utilizando ANTLR4 y Python para generar documentos HTML automáticamente.</p>
+<hr>
+<h2 style='color:darkgreen'>Fases principales de un compilador</h2>
+<ul>
+  <li>Análisis léxico</li>
+  <li>Análisis sintáctico</li>
+  <li>Análisis semántico</li>
+  <li>Optimización</li>
+  <li>Generación de código</li>
+</ul>
+<h2 style='color:purple'>Análisis Léxico</h2>
+<p style='text-align:justify'>Durante esta fase, el Lexer separa el código fuente en tokens. <br>Por ejemplo, palabras como titulo, h1 o imagen son identificadas como tokens del lenguaje.</p>
+<p style='color:darkblue'><b>El Lexer convierte texto plano en tokens.</b></p>
+<p style=''><i>ANTLR genera automáticamente el Lexer a partir de la gramática.</i></p>
+<p style='color:darkred'><u>Los tokens son la base del análisis sintáctico.</u></p>
+<hr>
+<h2 style='color:purple'>Análisis Sintáctico</h2>
+<p style='text-align:justify'>El Parser valida que las instrucciones sigan correctamente la gramática definida en DocScript.g4.</p>
+
+        <div style="text-align:center;">
+           <img 
+                src="https://es.ryte.com/wiki/img_auth.php/7/7c/AnalizadorSintactico-es-01.png" 
+                alt="Árbol sintáctico" 
+                width="420"
+                style="
+                    border:4px solid darkblue;
+                    border-radius:18px;
+                "
+            >
+        </div>
+        
+        <div style="text-align:center;">
+            <p>Ejemplo de árbol sintáctico generado por ANTLR</p>
+        </div>
+        <hr>
+<h2 style='color:purple'>Análisis Semántico</h2>
+<p style='text-align:justify'>El análisis semántico valida reglas lógicas del lenguaje. <br>Por ejemplo, que exista un título principal, que las imágenes tengan src y que las alineaciones sean válidas.</p>
+
+        <table border="1" cellpadding="5" cellspacing="0">
+        <tr><td>Validación</td><td>Descripción</td></tr><tr><td>Título obligatorio</td><td>El documento debe tener titulo</td></tr><tr><td>Imagen con src</td><td>Toda imagen necesita una ruta</td></tr><tr><td>URL obligatoria</td><td>Todo enlace necesita atributo url</td></tr><tr><td>Alineación válida</td><td>Solo left, center, right o justify</td></tr></table><br>
+<hr>
+<h2 style='color:purple'>Generación de Código HTML</h2>
+<p style='text-align:justify'>El patrón Visitor recorre el árbol sintáctico y transforma cada instrucción DocScript en etiquetas HTML equivalentes.</p>
+<p style='color:green'><b>DocScript -> HTML</b></p>
+<p style='text-align:justify'>Por ejemplo, la instrucción h1 del lenguaje se convierte automáticamente en una etiqueta HTML h1.</p>
+
+        <div style="text-align:center;">
+           <img 
+                src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" 
+                alt="Logo HTML5" 
+                width="200"
+                style="
+                    border:3px solid orange;
+                    border-radius:20px;
+                "
+            >
+        </div>
+        <hr>
+<h2 style='color:purple'>Interfaz Web</h2>
+<p style='text-align:justify'>El proyecto también implementa una interfaz web utilizando FastAPI. <br>Desde el navegador, el usuario puede escribir código DocScript, compilarlo y visualizar el resultado HTML en tiempo real.</p>
+
+        <div style="text-align:center;">
+           <img 
+                src="https://upload.wikimedia.org/wikipedia/commons/1/1a/FastAPI_logo.svg" 
+                alt="Logo FastAPI" 
+                width="260"
+                style="
+                    border:3px solid green;
+                    border-radius:15px;
+                "
+            >
+        </div>
+        
+        <a href="https://www.antlr.org/" target="_blank">Sitio oficial de ANTLR</a>
+        
+        <a href="https://fastapi.tiangolo.com/" target="_blank">Documentación de FastAPI</a>
+        <hr>
+<h2 style='color:darkblue'>Conclusión</h2>
+<p style='text-align:justify'>DocScript demuestra cómo es posible construir un lenguaje específico de dominio utilizando ANTLR, Python y el patrón Visitor. <br>El proyecto implementa las principales fases de un compilador y transforma instrucciones simples en documentos HTML completamente funcionales.</p>
+
+    </div>
+
+</body>
+
+</html>

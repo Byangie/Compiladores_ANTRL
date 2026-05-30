@@ -1,0 +1,11 @@
+fondo "pink"
+
+fondo "lightblue"
+
+h1 alineacion="diagonal" "Este encabezado tiene una alineación incorrecta"
+
+imagen alt="Imagen sin ruta"
+
+enlace "Enlace sin URL"
+
+p tamano="grande" "Este párrafo tiene un tamaño inválido."

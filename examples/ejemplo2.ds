@@ -1,0 +1,21 @@
+fondo "lavender"
+
+titulo color="purple" tamano="36" alineacion="center" "Mi Primer Documento DocScript"
+
+autor "Grupo No.6"
+
+h1 color="darkblue" "Introducción"
+
+p alineacion="justify" fuente="Arial" "DocScript permite escribir documentos usando instrucciones simples. 
+Luego el compilador interpreta este lenguaje y genera un archivo HTML automáticamente."
+
+linea
+
+h2 "Elementos básicos"
+
+lista
+  item "Título"
+  item "Autor"
+  item "Párrafos"
+  item "Listas"
+fin

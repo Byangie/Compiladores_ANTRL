@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docscript"
+version = "1.0.0"
+description = "Lenguaje DSL para generación de documentos HTML"
+
+authors = [
+    { name = "Angelica, Josue, Josseline, Jonathan, Katherine, Ariatna" }
+]
+
+readme = "README.md"
+
+requires-python = ">=3.10"
+
+[project.scripts]
+docscript = "docscript.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["docscript*"]
